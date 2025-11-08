@@ -1,0 +1,2 @@
+# character_sheets_convert
+いあきゃらのテキストをCSVに変換して、エクセルにインポートできる
